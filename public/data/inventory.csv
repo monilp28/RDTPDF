@@ -1,6 +1,6 @@
 makeName,year,model,sub-model,trim,mileage,value,sale_value,stock_number,engine
 Kia,2017,Forte,EX,EX,134928,11977,,S41051,2.0L 4
-Hyundai,2018,Kona,Essential,Essential,158239,13977,,S40901,2.0L 4
+Hyundai,2018,Kona,Essential,Essential,158239,13977,12977,S40901,2.0L 4
 Hyundai,2017,Elantra GT,SE,SE,95355,15977,14977,S41021,2.0L 4
 Kia,2017,Sportage,LX,LX,129132,15977,,11497,2.4L 4
 Kia,2020,Forte,EX,EX,74441,17977,,S72161,2.0L 4
@@ -8,10 +8,10 @@ Lexus,2011,RX 450h,Hybrid,Hybrid,186436,18977,,S63202,3.5L 6
 Chevrolet,2022,Trailblazer,AWD,AWD,141400,19977,,S63591,1.3L 3
 Chevrolet,2017,Silverado 1500,,,196220,20977,,S72371,5.3L 8
 Toyota,2021,Corolla Hatchback,,,90781,23977,,11493,2.0L 4
+Mercedes-Benz,2018,C-Class,4MATIC,4MATIC,84200,25977,24977,S80531,2.0L 4
 Toyota,2022,Corolla,SE,SE,70899,25977,,S72711,2.0L 4
-Mercedes-Benz,2018,C-Class,4MATIC,4MATIC,84200,25977,,S80531,2.0L 4
 Subaru,2020,Forester,Limited,Limited,121547,27977,26977,S62771,2.5L 4
-Honda,2022,City,LX,LX,136334,26977,,S72631,1.5L 4
+Honda,2022,CR-V,LX,LX,136334,26977,,S72631,1.5L 4
 Toyota,2024,Corolla,SE,SE,12403,29977,27977,S20611,2.0L 4
 Toyota,2026,Corolla,LE,LE,15682,28977,,11492,2.0L 4
 Toyota,2024,Camry,SE,SE,80431,29977,,11496,2.5L 4
@@ -19,13 +19,14 @@ Nissan,2019,Frontier,Crew Cab,Crew Cab,112471,29977,,S63901,4.0L 6
 Toyota,2025,GR86,,,11590,37977,36977,11487,2.4L 4
 Ram,2023,1500,Big Horn,Big Horn,70727,39977,36977,S71711,5.7L 8
 Toyota,2023,RAV4 Hybrid,XLE Premium,XLE Premium,122102,38977,37977,S62801,2.5L 4
-Toyota,2021,4Runner,Limited,Limited,170389,39977,,S63141,4.0L 6
+Toyota,2021,4Runner,Limited,Limited,170389,39977,38977,S63141,4.0L 6
 Toyota,2021,RAV4 Hybrid,Limited,Limited,79771,39977,,S63851,2.5L 4
 Toyota,2022,RAV4,AWD,AWD,62737,39977,,S72451,2.5L 4
 Toyota,2019,4Runner,TRD Pro,TRD Pro,137180,41977,,S72621,4.0L 6
 Jeep,2021,Gladiator,Rubicon,Rubicon,59743,44977,43977,114851,3.6L 6
 Toyota,2023,Tacoma,SR5,SR5,55094,44977,,S40991,3.5L 6
 Toyota,2021,RAV4 Hybrid,Limited,Limited,12116,45977,44977,V30001,2.5L 4
+Toyota,2024,Tundra,TRD Sport,TRD Sport,98296,44977,,S72591,3.4L 6
 Toyota,2023,Tacoma,TRD Sport,TRD Sport,73467,45977,,S72071,3.5L 6
 Toyota,2024,Tacoma,TRD,TRD,63121,48977,47977,S72041,2.4L 4
 Toyota,2024,Tundra,CrewMax,CrewMax,116088,53977,47977,S71831,3.4L 6
@@ -36,14 +37,15 @@ Toyota,2025,Sienna,XSE,XSE,33256,59977,,11498,2.5L 4
 Toyota,2024,Land Cruiser,Hybrid,Hybrid,55367,69977,,V60131,2.4L 4
 Toyota,2024,Tundra,Capstone,Capstone,54777,70977,,S72581,3.4L 6
 Toyota,2024,Land Cruiser,Premium,Premium,73639,73977,,V60111,2.4L 4
-Ford,2026,Ranger,Raptor,Raptor,8539,76977,,S72521,3.0L 6
+Ford,2026,Ranger,Raptor,Raptor,8539,76977,75977,S72521,3.0L 6
 Toyota,2026,Tundra,TRD Pro,TRD Pro,43639,81977,78977,11486,3.4L 6
 Land Rover,2024,Range Rover Sport,AWD,AWD,67180,82977,,S71881,3.0L 6
 Chevrolet,2024,Colorado,Trail Boss,Trail Boss,56603,,,S72731,2.7L 4
 Honda,2023,Ridgeline,Touring,Touring,103491,,,S63401,3.5L 6
-Toyota,2027,Land Cruiser,Hybrid,Hybrid,100,92485,,V6017,
-Toyota,2026,Highlander,XSE,XSE,100,60995,,S6399,
-Toyota,2026,Highlander Hybrid,Limited,Limited,100,,,S6374,
-Toyota,2026,Highlander Hybrid,Limited,Limited,100,64116,,S6419,
-Toyota,2026,RAV4,Hybrid,Hybrid,100,,,S6418,
-Toyota,2026,Tundra,CrewMax,CrewMax,100,78455,,S7134,
+Volkswagen,2022,Atlas Cross Sport,Execline,Execline,101366,,,S64011,3.6L 6
+Toyota,2026,RAV4,Limited,Limited,100,,,S6421,
+Toyota,2026,RAV4,XLE,XLE,100,,,S6425,
+Toyota,2026,RAV4,Limited,Limited,100,,,S6428,
+Toyota,2026,Tundra,SR,SR,100,67146,,S7275,
+Toyota,2027,Highlander Hybrid,XLE,XLE,100,58610,,V6019,
+Toyota,2026,RAV4,XLE,XLE,100,,,S6423,
