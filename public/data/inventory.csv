@@ -10,7 +10,7 @@ Chevrolet,2017,Silverado 1500,,,196220,20977,,S72371,5.3L 8
 Mercedes-Benz,2018,C-Class,4MATIC,4MATIC,84200,25977,23977,S80531,2.0L 4
 Subaru,2020,Forester,Limited,Limited,121547,27977,25977,S62771,2.5L 4
 Toyota,2022,Corolla,SE,SE,70899,25977,,S72711,2.0L 4
-Honda,2022,CR-V,LX,LX,136380,26977,,S72631,1.5L 4
+Honda,2022,City,LX,LX,136380,26977,,S72631,1.5L 4
 Toyota,2026,Corolla,LE,LE,15682,28977,,11492,2.0L 4
 Toyota,2024,Camry,SE,SE,80431,29977,,11496,2.5L 4
 Nissan,2019,Frontier,Crew Cab,Crew Cab,112471,29977,,S63901,4.0L 6
@@ -40,14 +40,16 @@ Toyota,2024,Tundra,Capstone,Capstone,54777,70977,69977,S72581,3.4L 6
 Toyota,2024,Land Cruiser,Hybrid,Hybrid,55367,69977,,V60131,2.4L 4
 Toyota,2026,Tundra,TRD Pro,TRD Pro,43639,81977,78977,11486,3.4L 6
 Land Rover,2024,Range Rover Sport,AWD,AWD,68028,82977,,S71881,3.0L 6
+Ford,2011,Edge,Sport,Sport,195000,,,S64231,3.7L 6
 GMC,2019,Sierra 1500,SLT,SLT,108192,,,S63671,5.3L 8
 Toyota,2022,RAV4,LE,LE,38425,,,S64271,2.5L 4
 Chrysler,2016,200,Limited,Limited,101020,,,V30081,3.6L 6
+Toyota,2024,4Runner,4WD,4WD,75022,,,11503,4.0L 6
 Toyota,2019,C-HR,,,167262,,,S63981,2.0L 4
 Toyota,2015,RAV4,LE,LE,216237,,,S64081,2.5L 4
+Toyota,2027,Tacoma,,,,52705,,V7002,
 Toyota,2026,Tacoma,Double Cab,Double Cab,100,62561,,S7280,
 Toyota,2026,Tacoma,Double Cab,Double Cab,100,58818,,S7281,
-Toyota,2026,Tacoma,Double Cab,Double Cab,100,58818,,S7279,
+Toyota,2027,Highlander Hybrid,XLE,XLE,100,58610,,V6021,
 Toyota,2027,Tundra,Capstone,Capstone,100,99760,,V7001,
 Toyota,2027,Tacoma,Double Cab,Double Cab,100,55817,,V7000,
-Toyota,2027,Tacoma,,,,52705,,V7002,
